@@ -1,14 +1,15 @@
 {
-  "version": "2.0.9",
+  "version": "2.0.10",
   "minAppVersion": "1.0.0",
   "targetEditions": [
     "all"
   ],
-  "releaseDate": "2026-10-27",
-  "bundleFileName": "bundle-v2.0.9.zip",
-  "bundleUrl": "https://raw.githubusercontent.com/kavathiya-ayush/reconx-releases/main/bundle-v2.0.9.zip",
-  "bundleSha256": "3e45e1126b24c50f6b77602bc0a23409833b0407ffd8b34811a1c9170e68426b",
-  "bundleSizeBytes": 10486573,
+  "releaseDate": "2026-11-05",
+  "bundleFileName": "bundle-v2.0.10.zip",
+  "bundleUrl": "https://raw.githubusercontent.com/kavathiya-ayush/reconx-releases/main/bundle-v2.0.10.zip",
+  "bundleSha256": "9284d1119d2442d3a3a3c130d6fe52ea323bca64e6d2ea49adf99ebe7613abe2",
+  "bundleSizeBytes": 547022,
   "isEngineUpgrade": false,
-  "changelog": "Fix continuous 2-second reload loop by clearing update status on reload and guarding toast timers"
+  "isBigUpdate": false,
+  "changelog": "Freeze pane column lock, blur-free ClearType typography & modal transitions"
 }
