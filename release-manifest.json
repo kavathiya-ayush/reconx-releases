@@ -1,15 +1,16 @@
 {
-  "version": "2.0.10",
+  "version": "2.0.11",
   "minAppVersion": "1.0.0",
   "targetEditions": [
     "all"
   ],
-  "releaseDate": "2026-11-05",
-  "bundleFileName": "bundle-v2.0.10.zip",
-  "bundleUrl": "https://raw.githubusercontent.com/kavathiya-ayush/reconx-releases/main/bundle-v2.0.10.zip",
-  "bundleSha256": "9284d1119d2442d3a3a3c130d6fe52ea323bca64e6d2ea49adf99ebe7613abe2",
-  "bundleSizeBytes": 547022,
+  "releaseDate": "2026-12-29",
+  "bundleFileName": "bundle-v2.0.11.zip",
+  "bundleUrl": "https://raw.githubusercontent.com/kavathiya-ayush/reconx-releases/main/bundle-v2.0.11.zip",
+  "bundleSha256": "e231d65a4c23b0c322a5d8fb6d3c593ac06772d3d7ff68c93580d0461d77a767",
+  "bundleSizeBytes": 547778,
   "isEngineUpgrade": false,
   "isBigUpdate": false,
-  "changelog": "Freeze pane column lock, blur-free ClearType typography & modal transitions"
+  "changelog": "ReconX 2.1 is ready and needs a new setup",
+  "signed": "RXU1.eyJwcm9kdWN0Ijoib2ZmaWNlLXVwZGF0ZSIsInZlcnNpb24iOiIyLjEuMCIsImtpbmQiOiJzZXR1cCIsIm5lZWRzIjoiMi4xLjAiLCJzaGEyNTYiOiIzMDMxNGJlZjYxMjU2NzM5M2ExYzliMWYwYTE5NWUzNjA5NjM1ZjEwNGE2NDZjMDMwYzI0ZmVkNTE3OTlmMDg5Iiwic2l6ZSI6MTE1ODAzNzk5LCJpc0JpZyI6dHJ1ZSwibm90ZXMiOiItIE9mZmljZSBQQ3Mgc2hhcmUgd29yayBzYWZlbHkgb3ZlciB0aGUgb2ZmaWNlIG5ldHdvcmtcbi0gRWFjaCBwZXJzb24gc2VlcyBhbmQgY2hhbmdlcyBvbmx5IHdoYXQgdGhlaXIgcm9sZSBhbGxvd3Ncbi0gRGFpbHkgYmFja3VwcyBhbmQgYW4gYWN0aXZpdHkgbG9nXG4tIEJpbGwgYW5kIHJlY2VpcHQgbnVtYmVycyBydW4gaW4gb3JkZXJcbi0gTGljZW5jZXMgYW5kIHVwZGF0ZXMgYXJlIGNoZWNrZWQgd2l0aCBhIHNpZ25hdHVyZVxuLSBBIGNhbmNlbGxlZCBvciBuZXcgbGljZW5jZSB3b3JrcyBhdCBvbmNlLCB3aXRob3V0IHR5cGluZyBhIGtleSIsInJlbGVhc2VkIjoiMjAyNi0xMi0yOVQwODoxODo1NS42OTRaIn0.HJDWWY9mbla8Z__Xgpgrwmh0GtPA4ILfudxw1GnwgEsT3UkU4wJuU_qsKys0qVgGttW3ZCchLsSGVF3paP74BQ"
 }
